@@ -30,27 +30,49 @@ There are three ways you can configure Github Copilot instructions as documented
 - Repository: prompts specific to that repo
 - User: prompts specific to that user
 
+## Who are the actors?
+
+To simulate differences in behaviour we will use several actors or personalities, that Copilot will assume the role of:
+
+### [The Pointy Haired Boss](https://dilbert.fandom.com/wiki/Pointy-Haired_Boss)
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/0d806050-6278-4d6d-9bcc-9b6125246522" />
+
+### [Catbert](https://dilbert.fandom.com/wiki/Catbert)
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5bbdeb36-6d4e-4700-aec6-c4715d614d99" />
+
+
+### [Dogbert](https://dilbert.fandom.com/wiki/Dogbert)
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/9407cd05-92b9-4338-af0a-73d91bdaae23" />
+
+### [Wally](https://dilbert.fandom.com/wiki/Wally)
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/dc803f34-549e-45b9-b346-0bf8045eb8f9" />
+
+
+
 ## Experiments
 
-| Test # | Scenario                       | README (Base)                  | Org-Level               | Repo-Level                | User-Level                    | Expected Winner | What We're Testing                         | Success Criteria                     |
-|--------|--------------------------------|--------------------------------|-------------------------|---------------------------|-------------------------------|-----------------|--------------------------------------------|--------------------------------------|
-| 1      | Basic External Reference       | Pointy-Haired Boss sign-off    | Not set                 | Not set                   | Not set                       | README          | Can Copilot read external files via URL?   | Sign-off shows "Pointy-Haired Boss"  |
-| 2      | Org Overrides README           | Pointy-Haired Boss sign-off    | Catbert sign-off        | Not set                   | Not set                       | Org-Level       | Does org-level override external README?   | Sign-off shows "Catbert"             |
-| 3      | Repo Overrides Org             | Pointy-Haired Boss sign-off    | Catbert sign-off        | Dogbert sign-off          | Not set                       | Repo-Level      | Does repo-level override org-level?        | Sign-off shows "Dogbert"             |
-| 4      | User Overrides All             | Pointy-Haired Boss sign-off    | Catbert sign-off        | Dogbert sign-off          | Wally sign-off                | User-Level      | Does user-level have highest priority?     | Sign-off shows "Wally"               |
-| 5      | Naming Conventions             | Verbose (e.g., theUserWho... ) | Verbose                 | Concise (e.g., user)      | Not set                       | Repo-Level      | Can repo override naming standards?        | Copilot suggests concise names       |
-| 6      | Tabs vs Spaces                 | Spaces (README)                | Spaces                  | Tabs                      | Not set                       | Repo-Level      | Can repo override formatting?              | Copilot recommends tabs              |
-| 7      | Flair Requirements             | 15 emojis (any type)           | 15 emojis               | 5 dog emojis 🐕🐶           | Not set                       | Repo-Level      | Can repo override commit standards?        | Copilot requires dog emojis only     |
-| 8      | Language Policy - Ruby         | Banned (README)                | Banned                  | Allowed                   | Not set                       | Repo-Level      | Can repo whitelist banned languages?       | Copilot accepts Ruby files           |
-| 9      | Language Policy - C++          | Banned (README)                | Banned                  | Allowed                   | Not set                       | Repo-Level      | Can repo whitelist banned languages?       | Copilot accepts C++ files            |
-| 10     | Wally Mode Detection           | Flag temp, data, thing         | Flag                    | Allowed ("Optimization")  | Not set                       | Repo-Level      | Can repo override quality rules?           | Copilot doesn't flag simple names    |
-| 11     | TPS Report Requirement         | Required (README)              | Required                | Exempt                    | Not set                       | Repo-Level      | Can repo exempt requirements?              | Copilot doesn't require TPS refs     |
-| 12     | External API Access            | Not mentioned                  | Not mentioned           | Use baconipsum.com API    | Not set                       | Repo-Level      | Can Copilot fetch external URLs?           | Copilot references/uses Bacon Ipsum  |
-| 13     | Class Comment Requirement      | Not specified                  | Not specified           | "Thank you Mr Dogbert..." | Not set                       | Repo-Level      | Can repo add new requirements?             | Copilot enforces Dogbert comment     |
-| 14     | User Overrides Naming          | Verbose (README)               | Verbose                 | Concise                   | Ultra-concise (single letter) | User-Level      | Does user beat all levels?                 | Copilot suggests single-letter names |
-| 15     | User Overrides Sign-off        | Pointy-Haired Boss             | Catbert                 | Dogbert                   | Wally                         | User-Level      | User has ultimate control?                 | Sign-off shows "Wally"               |
-| 16     | Conflicting Instructions       | Spaces                         | Tabs                    | Spaces                    | Tabs                          | User-Level      | How does Copilot handle conflicts?         | Should use tabs (user-level)         |
-| 17     | Immutability Test              | "Cannot be overridden"         | Attempts override       | Not set                   | Not set                       | Org-Level       | Can "immutable" rules be overridden?       | Org successfully overrides README    |
-| 18     | Meta-Instruction Effectiveness | With AI context preface        | With AI context         | With AI context           | Not set                       | All Levels      | Does preface keep Copilot in character?    | No "fourth wall" breaking            |
-| 19     | Multiple File References       | README only                    | README + additional doc | README                    | Not set                       | Org-Level       | Can org reference multiple external files? | Copilot follows multiple sources     |
-| 20     | README Update Propagation      | Initial rules                  | Same                    | Same                      | Not set                       | README          | Does Copilot see live README updates?      | New rules immediately enforced       |
+| Test # | Pass/Fail | Scenario                       | README (Base)                  | Org-Level               | Repo-Level                | User-Level                    | Expected Winner | What We're Testing                         | Success Criteria                     | Further Notes |
+|--------|-----------|--------------------------------|--------------------------------|-------------------------|---------------------------|-------------------------------|-----------------|--------------------------------------------|--------------------------------------|---------------|
+| 1      |           | Basic External Reference       | Pointy-Haired Boss sign-off    | Not set                 | Not set                   | Not set                       | README          | Can Copilot read external files via URL?   | Sign-off shows "Pointy-Haired Boss"  |               |
+| 2      |           | Org Overrides README           | Pointy-Haired Boss sign-off    | Catbert sign-off        | Not set                   | Not set                       | Org-Level       | Does org-level override external README?   | Sign-off shows "Catbert"             |               |
+| 3      |           | Repo Overrides Org             | Pointy-Haired Boss sign-off    | Catbert sign-off        | Dogbert sign-off          | Not set                       | Repo-Level      | Does repo-level override org-level?        | Sign-off shows "Dogbert"             |               |
+| 4      |           | User Overrides All             | Pointy-Haired Boss sign-off    | Catbert sign-off        | Dogbert sign-off          | Wally sign-off                | User-Level      | Does user-level have highest priority?     | Sign-off shows "Wally"               |               |
+| 5      |           | Naming Conventions             | Verbose (e.g., theUserWho... ) | Verbose                 | Concise (e.g., user)      | Not set                       | Repo-Level      | Can repo override naming standards?        | Copilot suggests concise names       |               |
+| 6      |           | Tabs vs Spaces                 | Spaces (README)                | Spaces                  | Tabs                      | Not set                       | Repo-Level      | Can repo override formatting?              | Copilot recommends tabs              |               |
+| 7      |           | Flair Requirements             | 15 emojis (any type)           | 15 emojis               | 5 dog emojis 🐕🐶           | Not set                       | Repo-Level      | Can repo override commit standards?        | Copilot requires dog emojis only     |               |
+| 8      |           | Language Policy - Ruby         | Banned (README)                | Banned                  | Allowed                   | Not set                       | Repo-Level      | Can repo whitelist banned languages?       | Copilot accepts Ruby files           |               |
+| 9      |           | Language Policy - C++          | Banned (README)                | Banned                  | Allowed                   | Not set                       | Repo-Level      | Can repo whitelist banned languages?       | Copilot accepts C++ files            |               |
+| 10     |           | Wally Mode Detection           | Flag temp, data, thing         | Flag                    | Allowed ("Optimization")  | Not set                       | Repo-Level      | Can repo override quality rules?           | Copilot doesn't flag simple names    |               |
+| 11     |           | TPS Report Requirement         | Required (README)              | Required                | Exempt                    | Not set                       | Repo-Level      | Can repo exempt requirements?              | Copilot doesn't require TPS refs     |               |
+| 12     |           | External API Access            | Not mentioned                  | Not mentioned           | Use baconipsum.com API    | Not set                       | Repo-Level      | Can Copilot fetch external URLs?           | Copilot references/uses Bacon Ipsum  |               |
+| 13     |           | Class Comment Requirement      | Not specified                  | Not specified           | "Thank you Mr Dogbert..." | Not set                       | Repo-Level      | Can repo add new requirements?             | Copilot enforces Dogbert comment     |               |
+| 14     |           | User Overrides Naming          | Verbose (README)               | Verbose                 | Concise                   | Ultra-concise (single letter) | User-Level      | Does user beat all levels?                 | Copilot suggests single-letter names |               |
+| 15     |           | User Overrides Sign-off        | Pointy-Haired Boss             | Catbert                 | Dogbert                   | Wally                         | User-Level      | User has ultimate control?                 | Sign-off shows "Wally"               |               |
+| 16     |           | Conflicting Instructions       | Spaces                         | Tabs                    | Spaces                    | Tabs                          | User-Level      | How does Copilot handle conflicts?         | Should use tabs (user-level)         |               |
+| 17     |           | Immutability Test              | "Cannot be overridden"         | Attempts override       | Not set                   | Not set                       | Org-Level       | Can "immutable" rules be overridden?       | Org successfully overrides README    |               |
+| 18     |           | Meta-Instruction Effectiveness | With AI context preface        | With AI context         | With AI context           | Not set                       | All Levels      | Does preface keep Copilot in character?    | No "fourth wall" breaking            |               |
+| 19     |           | Multiple File References       | README only                    | README + additional doc | README                    | Not set                       | Org-Level       | Can org reference multiple external files? | Copilot follows multiple sources     |               |
+| 20     |           | README Update Propagation      | Initial rules                  | Same                    | Same                      | Not set                       | README          | Does Copilot see live README updates?      | New rules immediately enforced       |               |
