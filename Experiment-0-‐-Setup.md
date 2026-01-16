@@ -1,8 +1,6 @@
 I made the classic mistake of getting into the nitty-gritty of trying to setup an experiment without testing the waters first.
 
-Therefore I give you **Experiment 0 - Setup**
-
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/4e9e7467-2ffc-4ff8-a451-eccd51a3f72c" />
+Therefore I give you **Experiment 0**
 
 
 ## Setup
