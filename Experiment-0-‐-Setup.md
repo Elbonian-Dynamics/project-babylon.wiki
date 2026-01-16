@@ -3,13 +3,13 @@ I made the classic mistake of getting into the nitty-gritty of trying to setup a
 Therefore I give you **Experiment 0 - Setup**
 
 
-## Details
+## Setup
 
 - Set the Organisation level prompt using this doc - https://github.com/Elbonian-Dynamics/elbonian-standards/blob/main/README.md
 - Create a Pull Request with some general Java code - https://github.com/Elbonian-Dynamics/project-babylon/pull/7
 - Request a review of the pull request by Copilot
 
-## Outcomes
+## Results
 
 Very tricky to get Copilot to behave and give feedback expected, as per the Elbonian guidelines.
 
