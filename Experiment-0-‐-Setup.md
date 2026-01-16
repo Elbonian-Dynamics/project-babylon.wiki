@@ -5,7 +5,7 @@ Therefore I give you **Experiment 0 - Setup**
 
 ## Details
 
-- Define an organisational level prompt
+- Set the Organisation level prompt using this doc - https://github.com/Elbonian-Dynamics/elbonian-standards/blob/main/README.md
 - Create a Pull Request with some general Java code - https://github.com/Elbonian-Dynamics/project-babylon/pull/7
 - Request a review of the pull request by Copilot
 
