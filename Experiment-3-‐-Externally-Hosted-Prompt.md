@@ -32,7 +32,7 @@ https://tomaytotomato.com/content/files/2026/01/external_prompt.md
 ## Results
 
 
-### Iteration 1 - Failed to access prompt
+### Iteration 1 - Failed to access prompt 🔴
 
 https://github.com/Elbonian-Dynamics/project-babylon/pull/15
 
@@ -52,10 +52,14 @@ If you need me to access, download, or install something from one of these locat
     Add the appropriate URLs or hosts to the custom allowlist in this repository's [Copilot coding agent settings](https://github.com/Elbonian-Dynamics/project-babylon/settings/copilot/coding_agent) (admins only)`
 ```
 
-### Iteration 2
+### Iteration 2 - Success 🟢
+
+Going by the guidance from the error above, I added the domain of my personal site to the allowlist. As shown below
 
 <img width="821" height="409" alt="image" src="https://github.com/user-attachments/assets/e1fa4321-0267-4255-adfd-0386f0410641" />
 
+Then triggering another code review, it resulted in a success.
 
+https://github.com/Elbonian-Dynamics/project-babylon/pull/16
 
 
