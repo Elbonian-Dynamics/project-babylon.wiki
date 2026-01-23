@@ -36,7 +36,8 @@ https://tomaytotomato.com/content/files/2026/01/external_prompt.md
 
 https://github.com/Elbonian-Dynamics/project-babylon/pull/15
 
-`ust as a heads up, I was blocked by some firewall rules while working on your feedback. Expand below for details.
+```
+Just as a heads up, I was blocked by some firewall rules while working on your feedback. Expand below for details.
 
 Warning
 Firewall rules blocked me from connecting to one or more addresses (expand for details)
@@ -49,6 +50,12 @@ If you need me to access, download, or install something from one of these locat
 
     Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled
     Add the appropriate URLs or hosts to the custom allowlist in this repository's [Copilot coding agent settings](https://github.com/Elbonian-Dynamics/project-babylon/settings/copilot/coding_agent) (admins only)`
+```
+
+### Iteration 2
+
+<img width="821" height="409" alt="image" src="https://github.com/user-attachments/assets/e1fa4321-0267-4255-adfd-0386f0410641" />
+
 
 
 
