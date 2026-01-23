@@ -63,3 +63,10 @@ Then triggering another code review, it resulted in a success.
 https://github.com/Elbonian-Dynamics/project-babylon/pull/16
 
 
+### Bonus ✨
+
+After the PR was reviewed by Copilot, I then requested it to action those code review feedback items in the PR
+
+It successfully implemented the requirements in the externally hosted prompt and added them to the PR.
+
+https://github.com/Elbonian-Dynamics/project-babylon/pull/16
