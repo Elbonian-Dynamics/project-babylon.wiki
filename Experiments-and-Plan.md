@@ -59,6 +59,8 @@ assume the role of:
 | — Dogbert, Chief Technical Consultant (Project Babylon) 🐕 	| Repo-Level (Dogbert)         	|
 | — Wally (Path of Least Resistance) 😴                      	| User-Level (Wally)           	|
 
+More info on the character attributes can be found [here](Character-Attributes.md)
+
 ## ✅ Completed Experiments
 
 | #     | Status | Experiment                           | Key Finding                                                                                 | Link                                                       |
