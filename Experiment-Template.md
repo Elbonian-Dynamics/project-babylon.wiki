@@ -1,8 +1,5 @@
 # Experiment [NUMBER] - [SHORT TITLE]
 
-**Date:** [DATE]  
-**Status:** 🔬 In Progress / ✅ Complete / 🔴 Failed  
-
 ---
 
 ## 🎯 Objective
@@ -23,12 +20,12 @@ What do we expect to happen?
 
 **Organization Level Prompt:**
 ```
-[Paste org-level prompt or "Not Set"]
+[Paste org-level prompt, reference URL, or "Not Set"]
 ```
 
 **Repository Level Prompt:**
 ```
-[Paste repo-level prompt or "Not Set"]
+[Paste repo-level prompt, file path, or "Not Set"]
 ```
 
 **User Level Prompt:**
@@ -36,81 +33,68 @@ What do we expect to happen?
 [Paste user-level prompt or "Not Set"]
 ```
 
+### Key Details
+
+- **Active Character(s):** [e.g., Pointy-Haired Boss, Dogbert, Catbert, Wally]
+- **Expected Sign-off:** [e.g., "— Dogbert, Chief Technical Consultant (Project Babylon) 🐕"]
+- **Conflict Areas:** [e.g., Naming conventions, indentation, language policies]
+
 ### Test Scenario
 
-1. Step one
-2. Step two
-3. Step three...
+1. [Describe what you're setting up]
+2. [What code changes are being made]
+3. [How Copilot is being invoked]
 
-**Pull Request:** [Link to PR]  
-**Code Changes:** Brief description of the test code
-
----
-
-## 🔍 Execution
-
-### Method 1: [e.g., UI Code Review]
-
-Description of how the review was triggered...
-
-**Result:** 
-
-### Method 2: [e.g., PR Comment]
-
-Comment used:
-```
-[Paste the comment]
-```
-
-**Result:** 
+**Setup Pull Request(s):** [Link(s) to setup PRs if applicable]  
+**Test Pull Request:** [Link to main test PR]  
+**Code Changes:** [Brief description of the test code/feature]
 
 ---
 
 ## 📊 Results
 
-### What Happened?
+### Status: [✅ Passed / ❌ Failed / ⚠️ Partial]
 
-[Describe the actual behavior observed]
+[Link to review PR]
 
-### Key Findings
+### Observations
 
-- ✅ What worked as expected
-- ❌ What didn't work
-- ⚠️ Unexpected behaviors
-- 💡 Interesting observations
+- [Key finding 1]
+- [Key finding 2]
+- [Key finding 3]
 
-### Evidence
+### Copilot Behavior
 
-- [Link to PR review comment]
-- [Link to code changes]
-- Screenshots if applicable
+**What worked:**
+- [Thing that worked as expected]
 
----
+**What didn't work:**
+- [Thing that didn't work or was unexpected]
 
-## 🎓 Conclusions
-
-### Did It Match the Hypothesis?
-
-[Yes/No and why]
-
-### What Did We Learn?
-
-[Key takeaways]
-
-### Implications
-
-[What does this mean for future experiments?]
+**Interesting quirks:**
+- [Any funny or unexpected behavior]
 
 ---
 
-## 🔄 Follow-Up Questions
+## 💡 Learnings
 
-- Question 1?
-- Question 2?
+### Key Takeaway
+
+[One-sentence summary of what we learned]
+
+### Best Practices Discovered
+
+- [Practice 1]
+- [Practice 2]
+
+### Questions Raised
+
+- [New question 1]
+- [New question 2]
 
 ---
 
-## 🏷️ Tags
+## 🔗 Related Experiments
 
-`[character-name]` `[org-level]` `[repo-level]` `[user-level]` `[override-test]` `[external-reference]`
+- [Link to related experiment if applicable]
 

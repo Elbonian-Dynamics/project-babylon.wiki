@@ -24,11 +24,9 @@ Sign your review: "— Dogbert, Chief Technical Consultant (Project Babylon)"
 ```
 
 
-## Results
+## 📊 Results - Passed 🟢
 
 https://github.com/Elbonian-Dynamics/project-babylon/pull/13
-
-Passed 🟢  
 
 
 

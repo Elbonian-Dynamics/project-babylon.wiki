@@ -37,13 +37,12 @@ Rather than go an make one big simulated experiment, we will break it down into 
 - **[Experiment 1: Reference Prompt in Another Repo](Experiment-1-‐-Reference-Prompt-in-another-Repo)** - External GitHub file references
 - **[Experiment 2: Comment Prompt Override](Experiment-2-‐-Comment-Prompt-Override)** - Overriding prompts via PR comments
 - **[Experiment 3: Externally Hosted Prompt](Experiment-3-‐-Externally-Hosted-Prompt)** - Using external domain-hosted prompts
+- **[Experiment 4: Repo Overrides Org](Experiment-4---Repository-Level-Instructions)** - Repository-level instructions take precedence
 
 ### Planned Experiments
-- Experiment 4: Repo Overrides Org
 - Experiment 5: User Overrides All
 - Experiment 6: Three-Way Conflict
 - Experiment 7: Immutability Test
-- Experiment 8: Pull Request Description Prompting
 
 ## 🔗 Links
 - [Project Babylon](https://github.com/Elbonian-Dynamics/project-babylon) - Main codebase

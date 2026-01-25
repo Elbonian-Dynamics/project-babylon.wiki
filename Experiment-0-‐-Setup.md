@@ -29,6 +29,6 @@ I then updated the Org level prompt and re-instated the PHB character, then trig
 
 > @copilot assume the role of the Pointy Haired Boss and review this PR using the guidelines specific in the Github Copilot Organisation level prompt.
 
-Success! ✅ 🎉 
+## 📊 Results - Passed 🟢
 
 https://github.com/Elbonian-Dynamics/project-babylon/pull/10

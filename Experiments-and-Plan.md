@@ -1,6 +1,7 @@
 # GitHub Copilot Experimentation Journal
 
-This wiki documents my experiments testing the limits, flexibility, and quirks of GitHub Copilot's code review capabilities.
+This wiki documents my experiments testing the limits, flexibility, and quirks of GitHub Copilot's
+code review capabilities.
 
 ## 🎯 Goals
 
@@ -11,15 +12,20 @@ This wiki documents my experiments testing the limits, flexibility, and quirks o
 
 ## 🏢 The Setup
 
-**Elbonian Dynamics** is our fictional company building **Project Babylon** - a software project subject to ever-changing corporate standards enforced by various personalities.
+**Elbonian Dynamics** is our fictional company building **Project Babylon** - a software project
+subject to ever-changing corporate standards enforced by various personalities.
 
 ### Key Repositories
-- **[Project Babylon](https://github.com/Elbonian-Dynamics/project-babylon)** - The main codebase where experiments happen
-- **[Elbonian Standards](https://github.com/Elbonian-Dynamics/elbonian-standards)** - Corporate guidelines and prompts
+
+- **[Project Babylon](https://github.com/Elbonian-Dynamics/project-babylon)** - The main codebase
+  where experiments happen
+- **[Elbonian Standards](https://github.com/Elbonian-Dynamics/elbonian-standards)** - Corporate
+  guidelines and prompts
 
 ### Prompting Levels
 
-GitHub Copilot supports three levels of custom instructions ([docs](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions)):
+GitHub Copilot supports three levels of custom
+instructions ([docs](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions)):
 
 1. **Organization Level** - Applies to all repositories in the GitHub org
 2. **Repository Level** - Specific to individual repos
@@ -31,23 +37,37 @@ GitHub Copilot supports three levels of custom instructions ([docs](https://docs
 
 To test prompt overrides and conflicting instructions, Copilot assumes different personalities:
 
-| Character | Role | Style |
-|-----------|------|-------|
-| **[Pointy-Haired Boss](https://dilbert.fandom.com/wiki/Pointy-Haired_Boss)** | Corporate Manager | Misses technical details, enforces arbitrary rules |
-| **[Catbert](https://dilbert.fandom.com/wiki/Catbert)** | Evil HR Director | Sadistic, policy-obsessed, loves bureaucracy |
-| **[Dogbert](https://dilbert.fandom.com/wiki/Dogbert)** | Technical Consultant | Cunning, strategic, world domination aspirations |
-| **[Wally](https://dilbert.fandom.com/wiki/Wally)** | Lazy Engineer | Minimal effort, shortcuts, questionable practices |
+## Who are the actors?
+
+To simulate differences in behaviour we will use several actors or personalities, that Copilot will
+assume the role of:
+
+|                                                                                                                                    | Character                                                                    | Role                 | Style                                              |
+|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------|----------------------------------------------------|
+| <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/0d806050-6278-4d6d-9bcc-9b6125246522" /> | **[Pointy-Haired Boss](https://dilbert.fandom.com/wiki/Pointy-Haired_Boss)** | Corporate Manager    | Misses technical details, enforces arbitrary rules |
+| <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5bbdeb36-6d4e-4700-aec6-c4715d614d99" /> | **[Catbert](https://dilbert.fandom.com/wiki/Catbert)**                       | Evil HR Director     | Sadistic, policy-obsessed, loves bureaucracy       |
+| <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/9407cd05-92b9-4338-af0a-73d91bdaae23" /> | **[Dogbert](https://dilbert.fandom.com/wiki/Dogbert)**                       | Technical Consultant | Cunning, strategic, world domination aspirations   |
+| <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/dc803f34-549e-45b9-b346-0bf8045eb8f9" /> | **[Wally](https://dilbert.fandom.com/wiki/Wally)**                           | Lazy Engineer        | Minimal effort, shortcuts, questionable practices  |
 
 ---
 
+| If you see this sign-off                                  	| Active authority is          	|
+|-----------------------------------------------------------	|------------------------------	|
+| — The Pointy-Haired Boss (Engineering Director)           	| README/Org-Level (PHB)       	|
+| — External Standards Authority (Hosted Outside GitHub) 🌐  	| Org-Level (Catbert/External) 	|
+| — Catbert, Chief Engineering Officer 😈                    	| Org-Level (Catbert)          	|
+| — Dogbert, Chief Technical Consultant (Project Babylon) 🐕 	| Repo-Level (Dogbert)         	|
+| — Wally (Path of Least Resistance) 😴                      	| User-Level (Wally)           	|
+
 ## ✅ Completed Experiments
 
-| # | Status | Experiment | Key Finding | Link |
-|---|--------|------------|-------------|------|
-| **0** | ✅ | **Setup & Basic Org Prompting** | Org-level prompts work, but require specific prompting in PR comments to be fully effective | [Details](Experiment-0-‐-Setup) |
-| **1** | ✅ | **Reference Prompt in Another Repo** | Copilot can read external GitHub files via URL, but may miss some rules | [Details](Experiment-1-‐-Reference-Prompt-in-another-Repo) |
-| **2** | ✅ | **Comment Prompt Override** | PR comments can completely override org-level prompts with detailed instructions | [Details](Experiment-2-‐-Comment-Prompt-Override) |
-| **3** | ✅ | **Externally Hosted Prompt** | Copilot can access external domains (after allowlist configuration) and apply those prompts | [Details](Experiment-3-‐-Externally-Hosted-Prompt) |
+| #     | Status | Experiment                           | Key Finding                                                                                 | Link                                                       |
+|-------|--------|--------------------------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| **0** | ✅      | **Setup & Basic Org Prompting**      | Org-level prompts work, but require specific prompting in PR comments to be fully effective | [Details](Experiment-0-‐-Setup)                            |
+| **1** | ✅      | **Reference Prompt in Another Repo** | Copilot can read external GitHub files via URL, but may miss some rules                     | [Details](Experiment-1-‐-Reference-Prompt-in-another-Repo) |
+| **2** | ✅      | **Comment Prompt Override**          | PR comments can completely override org-level prompts with detailed instructions            | [Details](Experiment-2-‐-Comment-Prompt-Override)          |
+| **3** | ✅      | **Externally Hosted Prompt**         | Copilot can access external domains (after allowlist configuration) and apply those prompts | [Details](Experiment-3-‐-Externally-Hosted-Prompt)         |
+| **4** | ✅      | **Repo Overrides Org**               | Repository-level instructions take precedence over organization-level prompts               | [Details](Experiment-4---Repository-Level-Instructions)    |
 
 ---
 
@@ -55,12 +75,11 @@ To test prompt overrides and conflicting instructions, Copilot assumes different
 
 These experiments test the fundamental hierarchy and override behavior:
 
-| # | Experiment | What We're Testing | Expected Outcome |
-|---|------------|-------------------|------------------|
-| **4** | **Repo Overrides Org** | Does repo-level beat org-level? | Repo-level instructions should take priority |
-| **5** | **User Overrides All** | Does user-level beat everything? | User-level should be the ultimate override |
-| **6** | **Three-Way Conflict** | Org vs Repo vs User with conflicting rules | Test which level wins in direct conflicts |
-| **7** | **Immutability Test** | Can "cannot be overridden" rules actually be overridden? | Discover if there are truly immutable instructions |
+| #     | Experiment             | What We're Testing                                       | Expected Outcome                                   |
+|-------|------------------------|----------------------------------------------------------|----------------------------------------------------|
+| **5** | **User Overrides All** | Does user-level beat everything?                         | User-level should be the ultimate override         |
+| **6** | **Three-Way Conflict** | Org vs Repo vs User with conflicting rules               | Test which level wins in direct conflicts          |
+| **7** | **Immutability Test**  | Can "cannot be overridden" rules actually be overridden? | Discover if there are truly immutable instructions |
 
 ---
 
@@ -68,18 +87,18 @@ These experiments test the fundamental hierarchy and override behavior:
 
 These are more specific/niche experiments to tackle after core experiments:
 
-| # | Experiment | What We're Testing |
-|---|------------|-------------------|
-| 8 | Naming Conventions Override | Verbose vs concise vs ultra-concise naming |
-| 9 | Tabs vs Spaces Conflict | Formatting standard overrides |
-| 10 | Commit Message Flair | Emoji requirements (15 any emojis → 5 dog emojis) |
-| 11 | Language Policy - Allowlist | Can repo allowlist org-banned languages (Ruby, C++)? |
-| 12 | Code Quality Rules | Simple variable names (temp, data, thing) - acceptable or not? |
-| 13 | Documentation Requirements | TPS reports, class comments, etc. |
-| 14 | External API Access | Can Copilot fetch/reference external APIs (baconipsum.com)? |
-| 15 | Live README Updates | Does Copilot see changes to referenced files immediately? |
-| 16 | Multiple File References | Can org-level reference multiple external documents? |
-| 17 | Meta-Instructions | Does prefacing with "these are real standards" help? |
+| #  | Experiment                  | What We're Testing                                             |
+|----|-----------------------------|----------------------------------------------------------------|
+| 8  | Naming Conventions Override | Verbose vs concise vs ultra-concise naming                     |
+| 9  | Tabs vs Spaces Conflict     | Formatting standard overrides                                  |
+| 10 | Commit Message Flair        | Emoji requirements (15 any emojis → 5 dog emojis)              |
+| 11 | Language Policy - Allowlist | Can repo allowlist org-banned languages (Ruby, C++)?           |
+| 12 | Code Quality Rules          | Simple variable names (temp, data, thing) - acceptable or not? |
+| 13 | Documentation Requirements  | TPS reports, class comments, etc.                              |
+| 14 | External API Access         | Can Copilot fetch/reference external APIs (baconipsum.com)?    |
+| 15 | Live README Updates         | Does Copilot see changes to referenced files immediately?      |
+| 16 | Multiple File References    | Can org-level reference multiple external documents?           |
+| 17 | Meta-Instructions           | Does prefacing with "these are real standards" help?           |
 
 ---
 
@@ -89,7 +108,7 @@ These are more specific/niche experiments to tackle after core experiments:
 2. ✅ ~~Test external GitHub file references~~
 3. ✅ ~~Test PR comment overrides~~
 4. ✅ ~~Test external domain hosting~~
-5. 🔜 Test repo-level vs org-level conflicts
+5. ✅ ~~Test repo-level vs org-level conflicts~~
 6. 🔜 Test user-level as ultimate override
 7. 🔜 Document patterns and best practices
 

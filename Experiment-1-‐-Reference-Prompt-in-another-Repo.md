@@ -17,7 +17,7 @@ Let's see what happens if we take away most of the prompt in the Org level and i
 - Request a Copilot review from the UI section
 - Request a Copilot review from a PR comment
 
-## Results
+## 📊 Results - Passed 🟢
 
 https://github.com/Elbonian-Dynamics/project-babylon/pull/11
 
