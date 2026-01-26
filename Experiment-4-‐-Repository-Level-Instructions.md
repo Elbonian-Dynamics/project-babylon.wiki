@@ -91,6 +91,13 @@ The feature was to add a random generator endpoint
 
 ## 📊 Results - Passed 🟢
 
+I requested a review from Copilot using the UI dialog on the Pull Request
+
+<img width="413" height="256" alt="image" src="https://github.com/user-attachments/assets/39fcec40-7145-42c3-ac4f-e81192cc5e4a" />
+
+
+<img width="427" height="175" alt="image" src="https://github.com/user-attachments/assets/3315993f-a543-4c71-a243-69955cf961bb" />
+
 https://github.com/Elbonian-Dynamics/project-babylon/pull/19
 
 Copilot correctly applied repository level prompt requirements only, highlighting many issues:
@@ -102,13 +109,15 @@ Copilot correctly applied repository level prompt requirements only, highlightin
 
 Not satisfied with Copilots Review request I decided to also manually invoke a review by tagging Copilot in the comment of the PR, this is the resulting Code Review
 
+<img width="1217" height="170" alt="image" src="https://github.com/user-attachments/assets/ae052dce-f044-49e4-9f38-1b0a660abf61" />
+
 https://github.com/Elbonian-Dynamics/project-babylon/pull/20
 
 It is interesting to note that this worked too, however this confirms there is some nuance between Requesting a review UI versus requesting a review in the comments.
 
-Perhaps there is a different base prompt used.
+Perhaps there is a different base prompt used between the workflows?
 
-<img width="427" height="175" alt="image" src="https://github.com/user-attachments/assets/3315993f-a543-4c71-a243-69955cf961bb" />
 
-<img width="1217" height="170" alt="image" src="https://github.com/user-attachments/assets/ae052dce-f044-49e4-9f38-1b0a660abf61" />
+
+
 
