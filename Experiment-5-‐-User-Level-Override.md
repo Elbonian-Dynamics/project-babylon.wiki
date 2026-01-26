@@ -68,7 +68,7 @@ https://github.com/Elbonian-Dynamics/project-babylon/blob/main/.github/copilot-i
 
 Wally prompt can be found [here](prompts/WALLY.md)
 
-The user level prompt was configured on the Github Copilot chat page 
+The user level prompt was configured on the Github Copilot chat page - https://github.com/copilot
 
 <img width="356" height="401" alt="image" src="https://github.com/user-attachments/assets/1b503159-163b-4996-91a2-02378e6ece3c" />
 
