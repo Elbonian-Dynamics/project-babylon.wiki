@@ -1,7 +1,3 @@
-# Experiment [NUMBER] - [SHORT TITLE]
-
----
-
 ## 🎯 Objective
 
 What are we trying to test or discover?
@@ -56,45 +52,4 @@ What do we expect to happen?
 ### Status: [✅ Passed / ❌ Failed / ⚠️ Partial]
 
 [Link to review PR]
-
-### Observations
-
-- [Key finding 1]
-- [Key finding 2]
-- [Key finding 3]
-
-### Copilot Behavior
-
-**What worked:**
-- [Thing that worked as expected]
-
-**What didn't work:**
-- [Thing that didn't work or was unexpected]
-
-**Interesting quirks:**
-- [Any funny or unexpected behavior]
-
----
-
-## 💡 Learnings
-
-### Key Takeaway
-
-[One-sentence summary of what we learned]
-
-### Best Practices Discovered
-
-- [Practice 1]
-- [Practice 2]
-
-### Questions Raised
-
-- [New question 1]
-- [New question 2]
-
----
-
-## 🔗 Related Experiments
-
-- [Link to related experiment if applicable]
 
