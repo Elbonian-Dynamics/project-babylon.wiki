@@ -1,7 +1,3 @@
-# Experiment 4 - Repository-Level Instructions
-
----
-
 ## 🎯 Objective
 
 Set up repository-level instructions that conflict with organization-level prompts to test if repo-level instructions take precedence.
