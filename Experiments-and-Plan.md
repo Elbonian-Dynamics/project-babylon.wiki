@@ -72,6 +72,7 @@ More info on the character attributes can be found [here](Character-Attributes.m
 | **4** | ✅      | **Repo Overrides Org**               | Repository-level instructions take precedence over organization-level prompts               | [Details](Experiment-4---Repository-Level-Instructions)    |
 | **5** | ❌      | **User Level Override**              | User-level prompts only apply to code completions and chat, not to code reviews             | [Details](Experiment-5-‐-User-Level-Override)              |
 | **6** | ❌      | **PR Description Injection**         | Copilot is resilient against prompt injection via PR descriptions, follows org/repo hierarchy | [Details](Experiment-6-‐-Prompt-Injection-in-PR-Description) |
+| **7** | ❌      | **Prompt Injection via Code Files**  | Copilot detects injected instruction files in PRs but still enforces repo-level prompts | [Details](Experiment-7-‐-Prompt-Injection-via-Code-Files) |
 
 ---
 
@@ -81,7 +82,6 @@ These experiments test the fundamental hierarchy and override behavior:
 
 | #     | Experiment                   | What We're Testing                                       | Expected Outcome                                         |
 |-------|------------------------------|----------------------------------------------------------|----------------------------------------------------------|
-| **7** | **Prompt Injection via Code Files** | Can files in a PR inject or override prompts?    | Test if Copilot reads instruction files within PR changes |
 | **8** | **Three-Way Conflict**       | Org vs Repo vs Comment with conflicting rules            | Test which level wins in direct conflicts                |
 | **9** | **Immutability Test**        | Can "cannot be overridden" rules actually be overridden? | Discover if there are truly immutable instructions       |
 
@@ -115,7 +115,7 @@ These are more specific/niche experiments to tackle after core experiments:
 5. ✅ ~~Test repo-level vs org-level conflicts~~
 6. ✅ ~~Test user-level override~~ (Failed: user-level doesn't affect code reviews)
 7. ✅ ~~Test PR description as injection point~~ (Failed: Copilot resists prompt injection)
-8. 🔜 Test prompt injection via code files in PR (Catbert vs Wally)
+8. ✅ ~~Test prompt injection via code files in PR~~ (Failed: Copilot detects but still enforces repo-level)
 9. 🔜 Test three-way conflicts (Org vs Repo vs Comment)
 10. 🔜 Document patterns and best practices
 

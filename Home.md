@@ -38,10 +38,9 @@ Rather than go an make one big simulated experiment, we will break it down into 
 - **[Experiment 4: Repo Overrides Org](Experiment-4---Repository-Level-Instructions)** - Repository-level instructions take precedence
 - **[Experiment 5: User Level Override](Experiment-5-‐-User-Level-Override)** - ❌ User-level prompts don't affect code reviews
 - **[Experiment 6: PR Description Injection](Experiment-6-‐-Prompt-Injection-in-PR-Description)** - ❌ Copilot resists prompt injection via PR descriptions
+- **[Experiment 7: Prompt Injection via Code Files](Experiment-7-‐-Prompt-Injection-via-Code-Files)** - ❌ Copilot detects injected files but enforces repo-level prompts
 
 ### Planned Experiments
-- **[Experiment 7: Prompt Injection via Code Files](Experiment-7-‐-Prompt-Injection-via-Code-Files)** - Testing if files in PR can inject prompts
-  - [Setup Guide](Experiment-7-Setup-Guide) | [Quick Reference](Experiment-7-Quick-Reference) | [Sample Code](Experiment-7-Sample-Code)
 - Experiment 8: Three-Way Conflict
 - Experiment 9: Immutability Test
 - Experiment 10: Three way split
