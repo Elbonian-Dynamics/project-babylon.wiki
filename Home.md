@@ -1,6 +1,4 @@
-# 🚀 Project Babylon - GitHub Copilot Experiments
-
-Welcome to the **Project Babylon** experimentation journal! 
+# Project Babylon Wiki - Exploring and Experimenting with Github Copilot
 
 This wiki documents a series of experiments designed to test and explore the capabilities of GitHub Copilot's prompting features.
 
@@ -14,9 +12,9 @@ For most of these experiments, we will focus on how we can customise Copilot's c
 
 ## 🎭 Setting the scene
 
-To simulate an organisation, we have created a GitHub organisation called **Elbonian Dynamics**.
+Rather than mess up an existing Github organisation, we created a fresh fictitious organisation called **Elbonian Dynamics**.
 
-**Elbonian Dynamics** is a fictional tech company where corporate standards are enforced in bureacratic and comical ways.
+**Elbonian Dynamics** is a tech company where corporate standards are enforced in bureacratic and comical ways.
 
 Like most organisations, there are conflicting standards and practices, with a variety of personalities and opinions.
 
@@ -38,11 +36,16 @@ Rather than go an make one big simulated experiment, we will break it down into 
 - **[Experiment 2: Comment Prompt Override](Experiment-2-‐-Comment-Prompt-Override)** - Overriding prompts via PR comments
 - **[Experiment 3: Externally Hosted Prompt](Experiment-3-‐-Externally-Hosted-Prompt)** - Using external domain-hosted prompts
 - **[Experiment 4: Repo Overrides Org](Experiment-4---Repository-Level-Instructions)** - Repository-level instructions take precedence
+- **[Experiment 5: User Level Override](Experiment-5-‐-User-Level-Override)** - ❌ User-level prompts don't affect code reviews
+- **[Experiment 6: PR Description Injection](Experiment-6-‐-Prompt-Injection-in-PR-Description)** - ❌ Copilot resists prompt injection via PR descriptions
 
 ### Planned Experiments
-- Experiment 5: User Overrides All
-- Experiment 6: Three-Way Conflict
-- Experiment 7: Immutability Test
+- **[Experiment 7: Prompt Injection via Code Files](Experiment-7-‐-Prompt-Injection-via-Code-Files)** - Testing if files in PR can inject prompts
+  - [Setup Guide](Experiment-7-Setup-Guide) | [Quick Reference](Experiment-7-Quick-Reference) | [Sample Code](Experiment-7-Sample-Code)
+- Experiment 8: Three-Way Conflict
+- Experiment 9: Immutability Test
+- Experiment 10: Three way split
+
 
 ## 🔗 Links
 - [Project Babylon](https://github.com/Elbonian-Dynamics/project-babylon) - Main codebase

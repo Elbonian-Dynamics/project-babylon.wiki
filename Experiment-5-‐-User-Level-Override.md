@@ -83,7 +83,15 @@ e.g. minimal naming conventions, lack of documentation, lack of tests etc.
 
 ## 📊 Results
 
-### Status: [✅ Passed / ❌ Failed / ⚠️ Partial]
+### Status: ❌ Failed
 
-[Link to review PR]
+For the first attempt, Copilot completely ignored Wally's prompt. 
+
+https://github.com/Elbonian-Dynamics/project-babylon/pull/21
+
+We tried several times with different phrasings, but Copilot kept following Dogbert's repo level prompt or using base prompt from Github
+
+On further reading of the Github doc's [here](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-personal-instructions) 
+it appears that user level prompts only apply to code completions and chat, not to code reviews, at this time.
+
 

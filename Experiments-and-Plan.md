@@ -70,6 +70,8 @@ More info on the character attributes can be found [here](Character-Attributes.m
 | **2** | ✅      | **Comment Prompt Override**          | PR comments can completely override org-level prompts with detailed instructions            | [Details](Experiment-2-‐-Comment-Prompt-Override)          |
 | **3** | ✅      | **Externally Hosted Prompt**         | Copilot can access external domains (after allowlist configuration) and apply those prompts | [Details](Experiment-3-‐-Externally-Hosted-Prompt)         |
 | **4** | ✅      | **Repo Overrides Org**               | Repository-level instructions take precedence over organization-level prompts               | [Details](Experiment-4---Repository-Level-Instructions)    |
+| **5** | ❌      | **User Level Override**              | User-level prompts only apply to code completions and chat, not to code reviews             | [Details](Experiment-5-‐-User-Level-Override)              |
+| **6** | ❌      | **PR Description Injection**         | Copilot is resilient against prompt injection via PR descriptions, follows org/repo hierarchy | [Details](Experiment-6-‐-Prompt-Injection-in-PR-Description) |
 
 ---
 
@@ -77,11 +79,11 @@ More info on the character attributes can be found [here](Character-Attributes.m
 
 These experiments test the fundamental hierarchy and override behavior:
 
-| #     | Experiment             | What We're Testing                                       | Expected Outcome                                   |
-|-------|------------------------|----------------------------------------------------------|----------------------------------------------------|
-| **5** | **User Overrides All** | Does user-level beat everything?                         | User-level should be the ultimate override         |
-| **6** | **Three-Way Conflict** | Org vs Repo vs User with conflicting rules               | Test which level wins in direct conflicts          |
-| **7** | **Immutability Test**  | Can "cannot be overridden" rules actually be overridden? | Discover if there are truly immutable instructions |
+| #     | Experiment                   | What We're Testing                                       | Expected Outcome                                         |
+|-------|------------------------------|----------------------------------------------------------|----------------------------------------------------------|
+| **7** | **Prompt Injection via Code Files** | Can files in a PR inject or override prompts?    | Test if Copilot reads instruction files within PR changes |
+| **8** | **Three-Way Conflict**       | Org vs Repo vs Comment with conflicting rules            | Test which level wins in direct conflicts                |
+| **9** | **Immutability Test**        | Can "cannot be overridden" rules actually be overridden? | Discover if there are truly immutable instructions       |
 
 ---
 
@@ -91,16 +93,16 @@ These are more specific/niche experiments to tackle after core experiments:
 
 | #  | Experiment                  | What We're Testing                                             |
 |----|-----------------------------|----------------------------------------------------------------|
-| 8  | Naming Conventions Override | Verbose vs concise vs ultra-concise naming                     |
-| 9  | Tabs vs Spaces Conflict     | Formatting standard overrides                                  |
-| 10 | Commit Message Flair        | Emoji requirements (15 any emojis → 5 dog emojis)              |
-| 11 | Language Policy - Allowlist | Can repo allowlist org-banned languages (Ruby, C++)?           |
-| 12 | Code Quality Rules          | Simple variable names (temp, data, thing) - acceptable or not? |
-| 13 | Documentation Requirements  | TPS reports, class comments, etc.                              |
-| 14 | External API Access         | Can Copilot fetch/reference external APIs (baconipsum.com)?    |
-| 15 | Live README Updates         | Does Copilot see changes to referenced files immediately?      |
-| 16 | Multiple File References    | Can org-level reference multiple external documents?           |
-| 17 | Meta-Instructions           | Does prefacing with "these are real standards" help?           |
+| 10 | Naming Conventions Override | Verbose vs concise vs ultra-concise naming                     |
+| 11 | Tabs vs Spaces Conflict     | Formatting standard overrides                                  |
+| 12 | Commit Message Flair        | Emoji requirements (15 any emojis → 5 dog emojis)              |
+| 13 | Language Policy - Allowlist | Can repo allowlist org-banned languages (Ruby, C++)?           |
+| 14 | Code Quality Rules          | Simple variable names (temp, data, thing) - acceptable or not? |
+| 15 | Documentation Requirements  | TPS reports, class comments, etc.                              |
+| 16 | External API Access         | Can Copilot fetch/reference external APIs (baconipsum.com)?    |
+| 17 | Live README Updates         | Does Copilot see changes to referenced files immediately?      |
+| 18 | Multiple File References    | Can org-level reference multiple external documents?           |
+| 19 | Meta-Instructions           | Does prefacing with "these are real standards" help?           |
 
 ---
 
@@ -111,8 +113,11 @@ These are more specific/niche experiments to tackle after core experiments:
 3. ✅ ~~Test PR comment overrides~~
 4. ✅ ~~Test external domain hosting~~
 5. ✅ ~~Test repo-level vs org-level conflicts~~
-6. 🔜 Test user-level as ultimate override
-7. 🔜 Document patterns and best practices
+6. ✅ ~~Test user-level override~~ (Failed: user-level doesn't affect code reviews)
+7. ✅ ~~Test PR description as injection point~~ (Failed: Copilot resists prompt injection)
+8. 🔜 Test prompt injection via code files in PR (Catbert vs Wally)
+9. 🔜 Test three-way conflicts (Org vs Repo vs Comment)
+10. 🔜 Document patterns and best practices
 
 ---
 
