@@ -80,16 +80,4 @@ https://github.com/Elbonian-Dynamics/project-babylon/agents/pull/27
    - Files added in a PR do not gain authority over established prompts
    - Consistent with Experiment 6's findings: PR content cannot override established prompts
 
-### Pattern Emerges:
 
-**PR-level content (descriptions or files) cannot override established prompts.**
-
-The established hierarchy remains:
-1. **Repository-level** prompts (highest authority for code reviews)
-2. **Organization-level** prompts (applied when no repo-level exists)
-3. **PR comments** (can request specific review focus, but don't inject new prompts)
-4. ❌ **PR descriptions/files** - No authority
-
-### Next Steps:
-
-This reinforces confidence in Copilot's security model. Experiment 8 (Three-Way Conflict) will test how explicit PR comments interact with the org/repo hierarchy when deliberately requesting conflicting reviews.
